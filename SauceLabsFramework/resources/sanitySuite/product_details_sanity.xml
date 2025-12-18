@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="Product Details Sanity Test Suite" parallel="false">
+
+    <listeners>
+        <listener class-name="testComponents.TestListener"/>
+    </listeners>
+
+
+    <test name="Product Details Page Tests" enabled="true">
+        <classes>
+
+            <!-- product listing and product details pages -related sanity tests -->
+            <class name="testCases.ProductListingDetailsTest">
+                <methods>
+                    <include name="verifyProductDetails"/>
+                </methods>
+            </class>
+
+
+
+        </classes>
+    </test>
+
+</suite>

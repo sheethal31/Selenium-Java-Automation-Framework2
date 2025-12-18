@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="Checkout Complete page Sanity Test Suite" parallel="false">
+
+    <listeners>
+        <listener class-name="testComponents.TestListener"/>
+    </listeners>
+
+
+    <test name="Checkout Completed Validation Tests" enabled="true">
+        <classes>
+
+            <!-- checkout completed -related sanity tests -->
+            <class name="testCases.CheckoutCompleteTest">
+                <methods>
+                    <include name="verifyCheckOutCompletePage"/>
+                </methods>
+            </class>
+
+
+        </classes>
+    </test>
+
+</suite>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="Checkout Sanity Test Suite" parallel="false">
+
+    <listeners>
+        <listener class-name="testComponents.TestListener"/>
+    </listeners>
+
+
+    <test name="Checkout Field Validation Tests" enabled="true">
+        <classes>
+
+            <!-- Checkout: Your Information page details -related sanity tests -->
+            <class name="testCases.CheckoutInformationTest">
+                <methods>
+                    <include name="verifyMandatoryField"/>
+                    <include name="verifyMissingFirstNameField"/>
+                    <include name="verifyMissingLastNameField"/>
+                    <include name="verifyMissingZipCodeField"/>
+                    <include name="checkoutRedirection"/>
+
+                </methods>
+            </class>
+
+
+        </classes>
+    </test>
+
+</suite>

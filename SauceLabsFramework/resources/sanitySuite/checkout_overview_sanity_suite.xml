@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="Cart Overview Sanity Test Suite" parallel="false">
+
+    <listeners>
+        <listener class-name="testComponents.TestListener"/>
+    </listeners>
+
+
+    <test name="Cart Overview verification Tests" enabled="true">
+        <classes>
+
+            <!-- Checkout overview page details -related sanity tests -->
+            <class name="testCases.CheckoutOverviewTest">
+                <methods>
+                    <include name="verifyDetailsDisplay"/>
+                    <include name="verifyTotalPrice"/>
+                    <include name="verifyTaxCalculation"/>
+                    <include name="verifyTotalAmount"/>
+
+                </methods>
+            </class>
+
+
+        </classes>
+    </test>
+
+</suite>
